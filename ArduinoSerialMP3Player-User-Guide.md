@@ -29,6 +29,17 @@ HELP
 
  t = Query total file count
 
+ f1 = Play folder 1. Try other numbers.
+
+ S = Sleep
+
+ W = Wake up
+
+ r = Reset
+
+
+
+
 
 
  **p = Play**
